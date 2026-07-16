@@ -1,0 +1,88 @@
+.sidebar {
+    width: 256px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #E5E7EB;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+ 
+.sidebar-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 16px;
+    border-bottom: 1px solid #E5E7EB;
+}
+ 
+.sidebar-logo-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: #F47B25;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+ 
+.sidebar-text1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+ 
+.sidebar-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #111827;
+}
+ 
+.sidebar-subtitle {
+    font-size: 12px;
+    color: #9CA3AF;
+}
+ 
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px;
+}
+ 
+.sidebar-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+    cursor: pointer;
+}
+ 
+.sidebar-bottom {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+    border-top: 1px solid #E5E7EB;
+}
+ 
+.sidebar-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+}
+ 
+.sidebar-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #FDE9D9;
+}
+ 
