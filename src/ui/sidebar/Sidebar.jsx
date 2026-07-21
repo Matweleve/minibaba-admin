@@ -1,5 +1,5 @@
 import React from 'react'
-import "./sidebar.css"
+import "./Sidebar.css"
 import { Store, LayoutGrid, Archive, ShoppingCart, MessageSquare, BarChart2, Settings } from "lucide-react"
 import { useNavigate } from 'react-router-dom'
 
